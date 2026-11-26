@@ -7,10 +7,9 @@
  * Author: Codeixer
  * Text Domain: woo-exchange-rate
  * Author URI: https://codeixer.com
- * Tested up to: 7.1
  * Requires at least: 6.0
  * WC requires at least: 5.0
- * WC tested up to: 11.2
+ * WC tested up to: 11.3
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * License: GPLv2 or later
