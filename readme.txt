@@ -3,7 +3,7 @@ Contributors: im_niloy, pkolomeitsev, blazecommerce
 Tags: multi currency, woocommerce currency switcher, currency switcher, Exchange Rates
 Plugin URL: https://wordpress.org/plugins/woo-exchange-rate/
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 17.6.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
