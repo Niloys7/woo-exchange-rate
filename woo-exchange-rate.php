@@ -3,7 +3,7 @@
  * Plugin Name: Multi Currency, Currency Switcher, Exchange Rates for WooCommerce - Mudra
  * Description: Allows to add exchange rates for WooCommerce
  * Plugin URI: https://wordpress.org/plugins/woo-exchange-rate/
- * Version: 17.6.0
+ * Version: 17.6.1
  * Author: Codeixer
  * Text Domain: woo-exchange-rate
  * Author URI: https://codeixer.com
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Help handle assets
-define( 'WOOER_VERSION', '17.6.0' );
+define( 'WOOER_VERSION', '17.6.1' );
 define( 'WOOER_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 define( 'WOOER_PLUGIN_BASENAME', plugin_basename( __FILE__ ) );
 

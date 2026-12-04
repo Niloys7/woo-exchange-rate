@@ -4,7 +4,7 @@ Tags: multi currency, woocommerce currency switcher, currency switcher, Exchange
 Plugin URL: https://wordpress.org/plugins/woo-exchange-rate/
 Requires at least: 6.0
 Tested up to: 7.2
-Stable tag: 17.6.0
+Stable tag: 17.6.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,11 @@ Please check if WooCommerce plugin already installed before to start.
 
 == Changelog ==
 
+= 17.6.1 =
+* Tested up to WordPress 7.2 and WooCommerce 11.3
+* The currency switcher no longer uses the deprecated jQuery .change() shorthand, which jQuery Migrate warns about
+* Removed the Tested up to line from the plugin header (WordPress.org reads it from readme.txt)
+
 = 17.6.0 =
 * Tested up to WordPress 7.1 and WooCommerce 11.2
 * Fixed a fatal error when the currency switcher sent an empty currency code
@@ -85,3 +90,8 @@ Please check if WooCommerce plugin already installed before to start.
 
 = 0.2.0-beta =
 16.09.2016 - first released with beta versions
+
+== Upgrade Notice ==
+
+= 17.6.1 =
+Compatibility update: tested up to WordPress 7.2 and WooCommerce 11.3, plus a jQuery deprecation fix in the currency switcher.
