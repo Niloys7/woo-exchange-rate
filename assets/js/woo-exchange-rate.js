@@ -10,7 +10,7 @@ jQuery(function($) {
     //global wc_cart_fragments_params
     var storage_key = (typeof wc_cart_fragments_params != 'undefined') ? wc_cart_fragments_params.fragment_name : null;
 
-    $(wooer_widget_id).change(function (e) {
+    $(wooer_widget_id).on('change', function (e) {
         currencyRedirectCallback(e.target.value);
     });
     
